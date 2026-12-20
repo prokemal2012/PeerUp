@@ -1,0 +1,24 @@
+services:
+  peerup:
+    build: .
+    env_file:
+      - .env.local
+    environment:
+      PEERUP_PERSISTENT_STORAGE: "1"
+      FIREBASE_PHONE_ENABLED: "0"
+    ports:
+      - "127.0.0.1:8787:8787"
+    volumes:
+      - peerup_data:/data
+    restart: unless-stopped
+    mem_limit: 256m
+    cpus: 1.0
+    pids_limit: 64
+    stop_grace_period: 35s
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8787/health',timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+volumes:
+  peerup_data:

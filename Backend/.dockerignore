@@ -1,0 +1,11 @@
+.venv
+.env*
+data
+__pycache__
+**/__pycache__
+*.sqlite*
+test_*.py
+benchmark_*.py
+validate_postgres.py
+backup_database.py
+.DS_Store

@@ -1,0 +1,5 @@
+# Optional legacy integrations only. Clerk sends and verifies email itself.
+# Install this file only when explicitly enabling Firebase Phone or Resend webhooks.
+-r requirements.lock.txt
+firebase-admin>=6.9,<8
+svix>=1.60,<2

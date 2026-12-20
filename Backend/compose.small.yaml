@@ -1,0 +1,10 @@
+# Optional 128 MiB profile, verified with the disposable HTTP workload.
+# Larger datasets, media traffic and concurrent AI may need more headroom.
+services:
+  peerup:
+    mem_limit: 128m
+    environment:
+      PEERUP_HTTP_WORKERS: "2"
+      PEERUP_PENDING_REQUESTS: "16"
+      PEERUP_AI_WORKERS: "1"
+      PEERUP_DB_CONNECTIONS: "6"

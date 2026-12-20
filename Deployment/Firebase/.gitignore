@@ -1,0 +1,7 @@
+config.json
+.env*
+*.private.json
+*service-account*.json
+
+.tools/
+__pycache__/

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>PeerUp Clerk authentication</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.peerup.student.demo</string>
+			</array>
+		</dict>
+	</array>
+	<key>ClerkPublishableKey</key>
+	<string>pk_test_ZGVhci1hcGhpZC01MDI3LmNsZXJrLmFjY291bnRzLmRldiQ</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_peerup-call._tcp</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>PeerUp görüntülü görüşmede, sen katılmayı seçtiğinde kameranı kullanır.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Kabul ettiğin yakındaki sesli veya görüntülü görüşmede diğer cihazla bağlantı kurmak için yerel ağ kullanılır.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Ses kaydı ve kabul ettiğin görüşmeler için mikrofon kullanılır.</string>
+	<key>PeerUpAPIBaseURL</key>
+	<string>https://peerup-api-7153bbe4.prokemal2012.workers.dev</string>
+	<key>PeerUpAppleSignInEnabled</key>
+	<false/>
+</dict>
+</plist>

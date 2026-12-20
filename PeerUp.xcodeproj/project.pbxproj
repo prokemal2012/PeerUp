@@ -1,0 +1,535 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+        AA1120000000000000000007 = {isa = PBXBuildFile; fileRef = AA1120000000000000000006;};
+        AA1120000000000000000002 = {isa = PBXBuildFile; fileRef = AA1120000000000000000001;};
+        AA1120000000000000000003 = {isa = PBXBuildFile; productRef = AA1120000000000000000005;};
+        FEED23200000000000000002 /* CheckpointViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEED23200000000000000001;};
+        FEED23100000000000000002 /* VisualAssets.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEED23100000000000000001;};
+        FEED17173000000000000002 = {isa = PBXBuildFile; fileRef = FEED17173000000000000001;};
+        FEED17172000000000000002 = {isa = PBXBuildFile; fileRef = FEED17172000000000000001;};
+        FEED17171000000000000002 = {isa = PBXBuildFile; fileRef = FEED17171000000000000001;};
+        FEED17100000000000000002 = {isa = PBXBuildFile; fileRef = FEED17100000000000000001; };
+		02483732B12005158C35CE35 /* NearbyCalls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16FCBA80A0CA44E67AD967B0 /* NearbyCalls.swift */; };
+		07B760A8663938679E1BD8F1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 649B6B9574A0BCCDA92857F0 /* PrivacyInfo.xcprivacy */; };
+		0C1EE2852331819F75422CFE /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AE51ED8F05C6AF33EAD68C6 /* DesignSystem.swift */; };
+		0CAA0C4B611AEF6EA7F673A8 /* AccountAndBuddy.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC873952163EA57A380EAE8B /* AccountAndBuddy.swift */; };
+		1FBAB97B0A58D0E2B615897E /* SocialModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32F1389B701B1227194A80B2 /* SocialModels.swift */; };
+		24544471E3D05B7686EA5E97 /* SessionViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BC4EA2B4FD39CCB0F37A47B /* SessionViews.swift */; };
+		38953615E654E2427114A7C1 /* CommunityViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 823338555B6D79DB53270856 /* CommunityViews.swift */; };
+		3C82F5EA4D29C7272369B4F8 /* TutorViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34FAA4AAE88EB5F61A016472 /* TutorViews.swift */; };
+		487C502A5481E87001E8CC43 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B73AD73C15A238B61E8EC06 /* Models.swift */; };
+		60A3382746FB350AD49E86B1 /* DiscoveryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD73ECA5D6D08C4719B329F8 /* DiscoveryViews.swift */; };
+		8054CD60C8407177AB5972DC /* ClerkSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36426C0C256C00409F5AF300 /* ClerkSupport.swift */; };
+		80FAC02A0BD5812E2A00F339 /* APIContractTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E05FCB614AB36FDEE72EE1F2 /* APIContractTests.swift */; };
+		86AA38A207B04AF06F4E67CB /* Personality.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D4C111BC3D4ECC9C0F53B5 /* Personality.swift */; };
+		978B64107F82DE4754FFDADA /* ProfileSocialViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26488BFB37F2E8F609885321 /* ProfileSocialViews.swift */; };
+		9E3F62B5A7AFF664088354AA /* LearningViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A33A4FCDCD14DF32DA20B539 /* LearningViews.swift */; };
+		A52B28A5577B5DB1C845E9D7 /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBBBA75F99CAFC0366769A37 /* Onboarding.swift */; };
+		A916C154BBD11770F8C7F965 /* LearningAIViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EFA3A0552A5B3A330DDBEAC /* LearningAIViews.swift */; };
+		AACC00000000000000000004 /* ClerkKit in Frameworks */ = {isa = PBXBuildFile; productRef = AACC00000000000000000002 /* ClerkKit */; };
+		AE1863D1DB9060F4EB38E151 /* PeerUpApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E594F30F683EB741C6602EC /* PeerUpApp.swift */; };
+		B55C13BC3881A15D7E46F19E /* DirectMessageViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B12453FE3306FFA55278403F /* DirectMessageViews.swift */; };
+		C9FE7F88D5B128DFDC194A6A /* DebugSmoke.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15F1AC993B77568461F11DA /* DebugSmoke.swift */; };
+		CC0013000000000000000002 /* CourseViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC0013000000000000000001 /* CourseViews.swift */; };
+		CF27168BA1BFAABBA39AFE4F /* DebugGallery.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5BB2A58BB4F68D449D2424E /* DebugGallery.swift */; };
+		CF8A4D27E1C506A7C75A76BE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13A8E21B3C5572EFC0556D16 /* Assets.xcassets */; };
+		EDC28C9AFE31166DF23B2177 /* ActivityViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8700F5E07EFF559BFC926868 /* ActivityViews.swift */; };
+		F9D2E2AB8EEAE24EE382E7CD /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1D780AC05A6B6229467D0D4 /* APIClient.swift */; };
+		FEED16100000000000000002 = {isa = PBXBuildFile; fileRef = FEED16100000000000000001; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXContainerItemProxy section */
+		3B07A601889A5C98A1E12C74 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0E8A3AD980EC179856012B7E;
+			remoteInfo = PeerUp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+        AA1120000000000000000006 = {isa = PBXFileReference; lastKnownFileType = text; path = "SwiftMath-LICENSE.txt"; sourceTree = "<group>";};
+        AA1120000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonRichContent.swift; sourceTree = "<group>";};
+        FEED23200000000000000001 /* CheckpointViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckpointViews.swift; sourceTree = "<group>";};
+        FEED23100000000000000001 /* VisualAssets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisualAssets.swift; sourceTree = "<group>";};
+        FEED17173000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIPermission.swift; sourceTree = "<group>";};
+        FEED17172000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipImages.swift; sourceTree = "<group>";};
+        FEED17171000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonRecap.swift; sourceTree = "<group>";};
+        FEED17100000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountVerification.swift; sourceTree = "<group>"; };
+		13A8E21B3C5572EFC0556D16 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		16FCBA80A0CA44E67AD967B0 /* NearbyCalls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyCalls.swift; sourceTree = "<group>"; };
+		26488BFB37F2E8F609885321 /* ProfileSocialViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSocialViews.swift; sourceTree = "<group>"; };
+		32F1389B701B1227194A80B2 /* SocialModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SocialModels.swift; sourceTree = "<group>"; };
+		34FAA4AAE88EB5F61A016472 /* TutorViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorViews.swift; sourceTree = "<group>"; };
+		36426C0C256C00409F5AF300 /* ClerkSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClerkSupport.swift; sourceTree = "<group>"; };
+		38A007151ABE87CC01A5B6E9 /* PeerUp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PeerUp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E594F30F683EB741C6602EC /* PeerUpApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeerUpApp.swift; sourceTree = "<group>"; };
+		649B6B9574A0BCCDA92857F0 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7AE51ED8F05C6AF33EAD68C6 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		823338555B6D79DB53270856 /* CommunityViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommunityViews.swift; sourceTree = "<group>"; };
+		8700F5E07EFF559BFC926868 /* ActivityViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityViews.swift; sourceTree = "<group>"; };
+		8B73AD73C15A238B61E8EC06 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		8BC4EA2B4FD39CCB0F37A47B /* SessionViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionViews.swift; sourceTree = "<group>"; };
+		9EFA3A0552A5B3A330DDBEAC /* LearningAIViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningAIViews.swift; sourceTree = "<group>"; };
+		A15F1AC993B77568461F11DA /* DebugSmoke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugSmoke.swift; sourceTree = "<group>"; };
+		A33A4FCDCD14DF32DA20B539 /* LearningViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningViews.swift; sourceTree = "<group>"; };
+		B12453FE3306FFA55278403F /* DirectMessageViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectMessageViews.swift; sourceTree = "<group>"; };
+		B3D4C111BC3D4ECC9C0F53B5 /* Personality.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Personality.swift; sourceTree = "<group>"; };
+		B5BB2A58BB4F68D449D2424E /* DebugGallery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugGallery.swift; sourceTree = "<group>"; };
+		B7480EC88B7F22D0A4757273 /* PeerUpTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = PeerUpTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD73ECA5D6D08C4719B329F8 /* DiscoveryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryViews.swift; sourceTree = "<group>"; };
+		CC0013000000000000000001 /* CourseViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseViews.swift; sourceTree = "<group>"; };
+		E05FCB614AB36FDEE72EE1F2 /* APIContractTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIContractTests.swift; sourceTree = "<group>"; };
+		F1D780AC05A6B6229467D0D4 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		FBBBA75F99CAFC0366769A37 /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+		FC873952163EA57A380EAE8B /* AccountAndBuddy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountAndBuddy.swift; sourceTree = "<group>"; };
+		FEED16100000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomUI.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7561BFB015D8F536760CB671 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AACC00000000000000000004 /* ClerkKit in Frameworks */,
+                AA1120000000000000000003,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99C7943D90D870A50ADE9160 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3A2A88DEEFF3D1D23E496597 /* PeerUp */ = {
+			isa = PBXGroup;
+			children = (
+                FEED17173000000000000001,
+                FEED17172000000000000001,
+                FEED17171000000000000001,
+				FEED16100000000000000001,
+				CC0013000000000000000001 /* CourseViews.swift */,
+				9EFA3A0552A5B3A330DDBEAC /* LearningAIViews.swift */,
+				36426C0C256C00409F5AF300 /* ClerkSupport.swift */,
+                FEED17100000000000000001,
+				16FCBA80A0CA44E67AD967B0 /* NearbyCalls.swift */,
+				B12453FE3306FFA55278403F /* DirectMessageViews.swift */,
+				823338555B6D79DB53270856 /* CommunityViews.swift */,
+				26488BFB37F2E8F609885321 /* ProfileSocialViews.swift */,
+				B3D4C111BC3D4ECC9C0F53B5 /* Personality.swift */,
+                FEED23100000000000000001 /* VisualAssets.swift */,
+                AA1120000000000000000001,
+                AA1120000000000000000006,
+                FEED23200000000000000001 /* CheckpointViews.swift */,
+				32F1389B701B1227194A80B2 /* SocialModels.swift */,
+				B5BB2A58BB4F68D449D2424E /* DebugGallery.swift */,
+				BD73ECA5D6D08C4719B329F8 /* DiscoveryViews.swift */,
+				8700F5E07EFF559BFC926868 /* ActivityViews.swift */,
+				A15F1AC993B77568461F11DA /* DebugSmoke.swift */,
+				F1D780AC05A6B6229467D0D4 /* APIClient.swift */,
+				FC873952163EA57A380EAE8B /* AccountAndBuddy.swift */,
+				7AE51ED8F05C6AF33EAD68C6 /* DesignSystem.swift */,
+				A33A4FCDCD14DF32DA20B539 /* LearningViews.swift */,
+				8B73AD73C15A238B61E8EC06 /* Models.swift */,
+				FBBBA75F99CAFC0366769A37 /* Onboarding.swift */,
+				5E594F30F683EB741C6602EC /* PeerUpApp.swift */,
+				8BC4EA2B4FD39CCB0F37A47B /* SessionViews.swift */,
+				34FAA4AAE88EB5F61A016472 /* TutorViews.swift */,
+				13A8E21B3C5572EFC0556D16 /* Assets.xcassets */,
+				649B6B9574A0BCCDA92857F0 /* PrivacyInfo.xcprivacy */,
+			);
+			path = PeerUp;
+			sourceTree = "<group>";
+		};
+		8B7A6DECC0651D269EA794C7 /* PeerUpTests */ = {
+			isa = PBXGroup;
+			children = (
+				E05FCB614AB36FDEE72EE1F2 /* APIContractTests.swift */,
+			);
+			path = PeerUpTests;
+			sourceTree = "<group>";
+		};
+		EDA6D6223944636B9C5B54AA = {
+			isa = PBXGroup;
+			children = (
+				FEED15100000000000000003,
+				3A2A88DEEFF3D1D23E496597 /* PeerUp */,
+				8B7A6DECC0651D269EA794C7 /* PeerUpTests */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FEED15100000000000000002,
+				38A007151ABE87CC01A5B6E9 /* PeerUp.app */,
+				B7480EC88B7F22D0A4757273 /* PeerUpTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A06C5E2DA34E686D888A695 /* PeerUpTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 87F2532CB576F7CE6EB48F72 /* Build configuration list for PBXNativeTarget "PeerUpTests" */;
+			buildPhases = (
+				9F3002A5D69B22D357A58AA9 /* Sources */,
+				99C7943D90D870A50ADE9160 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2A21D9E9044D0B11FAFCCFE3 /* PBXTargetDependency */,
+			);
+			name = PeerUpTests;
+			productName = PeerUpTests;
+			productReference = B7480EC88B7F22D0A4757273 /* PeerUpTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0E8A3AD980EC179856012B7E /* PeerUp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4FE71F2A87991572F562EAA3 /* Build configuration list for PBXNativeTarget "PeerUp" */;
+			buildPhases = (
+				BCE16DD0260827ECF338C787 /* Sources */,
+				7561BFB015D8F536760CB671 /* Frameworks */,
+				0189424A5A60FED329FA868E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PeerUp;
+			packageProductDependencies = (
+				AACC00000000000000000002 /* ClerkKit */,
+                AA1120000000000000000005,
+			);
+			productName = PeerUp;
+			productReference = 38A007151ABE87CC01A5B6E9 /* PeerUp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					0E8A3AD980EC179856012B7E = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = BC7E287B75C6D3E574547D08 /* Build configuration list for PBXProject "PeerUp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				tr,
+				en,
+				Base,
+			);
+			mainGroup = EDA6D6223944636B9C5B54AA;
+			packageReferences = (
+				AACC00000000000000000001 /* XCRemoteSwiftPackageReference "clerk-ios" */,
+                AA1120000000000000000004,
+			);
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FEED15100000000000000001,
+				0E8A3AD980EC179856012B7E /* PeerUp */,
+				0A06C5E2DA34E686D888A695 /* PeerUpTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0189424A5A60FED329FA868E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF8A4D27E1C506A7C75A76BE /* Assets.xcassets in Resources */,
+                AA1120000000000000000007,
+				07B760A8663938679E1BD8F1 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9F3002A5D69B22D357A58AA9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80FAC02A0BD5812E2A00F339 /* APIContractTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCE16DD0260827ECF338C787 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FEED16100000000000000002,
+				CC0013000000000000000002 /* CourseViews.swift in Sources */,
+				A916C154BBD11770F8C7F965 /* LearningAIViews.swift in Sources */,
+				8054CD60C8407177AB5972DC /* ClerkSupport.swift in Sources */,
+                FEED17100000000000000002,
+				02483732B12005158C35CE35 /* NearbyCalls.swift in Sources */,
+				B55C13BC3881A15D7E46F19E /* DirectMessageViews.swift in Sources */,
+				38953615E654E2427114A7C1 /* CommunityViews.swift in Sources */,
+				978B64107F82DE4754FFDADA /* ProfileSocialViews.swift in Sources */,
+				86AA38A207B04AF06F4E67CB /* Personality.swift in Sources */,
+                FEED23100000000000000002 /* VisualAssets.swift in Sources */,
+                FEED23200000000000000002 /* CheckpointViews.swift in Sources */,
+                FEED17173000000000000002,
+                FEED17172000000000000002,
+                FEED17171000000000000002,
+				1FBAB97B0A58D0E2B615897E /* SocialModels.swift in Sources */,
+				CF27168BA1BFAABBA39AFE4F /* DebugGallery.swift in Sources */,
+				60A3382746FB350AD49E86B1 /* DiscoveryViews.swift in Sources */,
+				EDC28C9AFE31166DF23B2177 /* ActivityViews.swift in Sources */,
+				C9FE7F88D5B128DFDC194A6A /* DebugSmoke.swift in Sources */,
+				F9D2E2AB8EEAE24EE382E7CD /* APIClient.swift in Sources */,
+				0CAA0C4B611AEF6EA7F673A8 /* AccountAndBuddy.swift in Sources */,
+				0C1EE2852331819F75422CFE /* DesignSystem.swift in Sources */,
+                AA1120000000000000000002,
+				9E3F62B5A7AFF664088354AA /* LearningViews.swift in Sources */,
+				487C502A5481E87001E8CC43 /* Models.swift in Sources */,
+				A52B28A5577B5DB1C845E9D7 /* Onboarding.swift in Sources */,
+				AE1863D1DB9060F4EB38E151 /* PeerUpApp.swift in Sources */,
+				24544471E3D05B7686EA5E97 /* SessionViews.swift in Sources */,
+				3C82F5EA4D29C7272369B4F8 /* TutorViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2A21D9E9044D0B11FAFCCFE3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0E8A3AD980EC179856012B7E /* PeerUp */;
+			targetProxy = 3B07A601889A5C98A1E12C74 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		639A7CA24D39909E713B47F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                OTHER_LDFLAGS = "$(inherited) -ObjC";
+                "CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = PeerUp/Device.entitlements;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = PeerUp/Simulator.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_STYLE[sdk=iphonesimulator*]" = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = J6WHWCLSFA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PeerUp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PeerUp;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peerup.student.demo;
+                LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7082CC0B6FC1282FCEABD07A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                OTHER_LDFLAGS = "$(inherited) -ObjC";
+                "CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = PeerUp/Device.entitlements;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = PeerUp/Simulator.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				"CODE_SIGN_STYLE[sdk=iphonesimulator*]" = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = J6WHWCLSFA;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PeerUp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = PeerUp;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peerup.student.demo;
+                LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		89E1FD6268CC0F221A2BE178 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		942EEBBACD6C88CAE7F29B29 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peerup.student.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PeerUp.app/PeerUp";
+			};
+			name = Release;
+		};
+		E6DE6C99132752C914FEF632 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		FCB48D8F88BCDB0ED9FADFD7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peerup.student.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PeerUp.app/PeerUp";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4FE71F2A87991572F562EAA3 /* Build configuration list for PBXNativeTarget "PeerUp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7082CC0B6FC1282FCEABD07A /* Debug */,
+				639A7CA24D39909E713B47F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		87F2532CB576F7CE6EB48F72 /* Build configuration list for PBXNativeTarget "PeerUpTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FCB48D8F88BCDB0ED9FADFD7 /* Debug */,
+				942EEBBACD6C88CAE7F29B29 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC7E287B75C6D3E574547D08 /* Build configuration list for PBXProject "PeerUp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89E1FD6268CC0F221A2BE178 /* Debug */,
+				E6DE6C99132752C914FEF632 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+        AA1120000000000000000004 = {isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/mgriebling/SwiftMath.git"; requirement = {kind = exactVersion; version = 1.7.3;};};
+		AACC00000000000000000001 /* XCRemoteSwiftPackageReference "clerk-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/clerk/clerk-ios";
+			requirement = {
+				kind = revision;
+				revision = d85ac699f1b54d63f8a509a7d2f179f96517c429;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+        AA1120000000000000000005 = {isa = XCSwiftPackageProductDependency; package = AA1120000000000000000004; productName = SwiftMath;};
+		AACC00000000000000000002 /* ClerkKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AACC00000000000000000001 /* XCRemoteSwiftPackageReference "clerk-ios" */;
+			productName = ClerkKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+		FEED15100000000000000004 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutTests.swift; sourceTree = "<group>"; };
+		FEED15100000000000000002 = { isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = PeerUpUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FEED15100000000000000003 = { isa = PBXGroup; children = (FEED15100000000000000004,); path = PeerUpUITests; sourceTree = "<group>"; };
+		FEED15100000000000000005 = { isa = PBXBuildFile; fileRef = FEED15100000000000000004; };
+		FEED15100000000000000006 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (FEED15100000000000000005,); runOnlyForDeploymentPostprocessing = 0; };
+		FEED15100000000000000007 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		FEED1510000000000000000C = { isa = PBXContainerItemProxy; containerPortal = 98F54143AB4E86B28C3AFEE0; proxyType = 1; remoteGlobalIDString = 0E8A3AD980EC179856012B7E; remoteInfo = PeerUp; };
+		FEED1510000000000000000B = { isa = PBXTargetDependency; target = 0E8A3AD980EC179856012B7E; targetProxy = FEED1510000000000000000C; };
+		FEED15100000000000000009 = { isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; PRODUCT_BUNDLE_IDENTIFIER = com.peerup.student.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = PeerUp; CODE_SIGN_STYLE = Automatic; "CODE_SIGN_STYLE[sdk=iphonesimulator*]" = Manual; "CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";}; name = Debug; };
+		FEED1510000000000000000A = { isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; PRODUCT_BUNDLE_IDENTIFIER = com.peerup.student.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = PeerUp; CODE_SIGN_STYLE = Automatic; "CODE_SIGN_STYLE[sdk=iphonesimulator*]" = Manual; "CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";}; name = Release; };
+		FEED15100000000000000008 = { isa = XCConfigurationList; buildConfigurations = (FEED15100000000000000009,FEED1510000000000000000A,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		FEED15100000000000000001 = { isa = PBXNativeTarget; buildConfigurationList = FEED15100000000000000008; buildPhases = (FEED15100000000000000006,FEED15100000000000000007,); buildRules = (); dependencies = (FEED1510000000000000000B,); name = PeerUpUITests; productName = PeerUpUITests; productReference = FEED15100000000000000002; productType = "com.apple.product-type.bundle.ui-testing"; };
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

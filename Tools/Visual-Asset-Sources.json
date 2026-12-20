@@ -1,0 +1,41 @@
+{
+  "sourceArtwork": "Original user-supplied PNG atlases, copied without pixel changes. Frames are cropped once by the native app; labels and interactive controls remain native.",
+  "sources": [
+    {
+      "asset": "PeerUpVisualKit",
+      "sha256": "1dcf15742b4ac45c9696152d43cf1150249d3c610ff72a95cbce68b632874927"
+    },
+    {
+      "asset": "LearningRoadCollection",
+      "sha256": "3ed0993d72d0f2aa0321618669e4dc086060b62b1fd8d6c638ca8f939e249583"
+    },
+    {
+      "asset": "LearningDecorations",
+      "sha256": "fadde5c75ea9063c36172afd87e268d2fe2c68d866f328e8817848b6fdee6f10"
+    },
+    {
+      "asset": "PipBannerCollection",
+      "sha256": "b342841ea704442929f608616d995e76807bbb5a5c9a9258edaa78440429abe3"
+    },
+    {
+      "asset": "CheckpointCollection",
+      "sha256": "8d3d8abda638a8fd7ba29cc257fcc0d3847496059684329ac0a9b05032e22d3d"
+    }
+  ],
+  "counts": {
+    "road": 12,
+    "badge": 18,
+    "empty": 6,
+    "decoration": 14,
+    "campaign": 6,
+    "banner": 20,
+    "checkpoint": 10
+  },
+  "latestRoles": {
+    "learningBackgrounds": "LearningRoadCollection",
+    "profileAndCampaignBanners": "PipBannerCollection",
+    "decorativeElements": "LearningDecorations",
+    "badgesAndEmptyStates": "PeerUpVisualKit",
+    "checkpointButtons": "CheckpointCollection"
+  }
+}

@@ -1,0 +1,25 @@
+name: Backend checks
+on:
+  push:
+    paths: ['Backend/**', 'Deployment/Firebase/**', '.github/workflows/backend.yml']
+  pull_request:
+    paths: ['Backend/**', 'Deployment/Firebase/**', '.github/workflows/backend.yml']
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: Backend/requirements.lock.txt
+      - run: python -m pip install -r Backend/requirements-verification.txt
+      - run: python -m pip check
+      - run: python -m compileall -q Backend Deployment/Firebase
+      - run: python -m unittest discover -s Backend -p 'test_*.py'
+      - run: python Backend/validate_postgres.py --bin "$(pg_config --bindir)"
+      - run: docker build -t peerup-backend:check Backend
